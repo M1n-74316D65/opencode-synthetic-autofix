@@ -1,0 +1,22 @@
+{
+  "name": "opencode-synthetic-autofix",
+  "version": "0.1.0",
+  "description": "opencode plugin that uses Synthetic's diff-apply model to fix failed edits before they run",
+  "license": "MIT",
+  "type": "module",
+  "main": "plugin.ts",
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": [
+    "opencode",
+    "synthetic",
+    "diff-apply",
+    "autofix",
+    "plugin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/M1n-74316D65/opencode-synthetic-autofix"
+  }
+}
